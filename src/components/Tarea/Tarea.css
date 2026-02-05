@@ -1,0 +1,14 @@
+.tarea {
+  width: 50%;
+  background-color: white;
+  border-radius: 5px;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.btn-borrar {
+  width: 60px;
+  background-color: rgb(183, 1, 1);
+}
